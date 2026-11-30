@@ -1953,3 +1953,5 @@
 - [ ] https://jobs.ashbyhq.com/relay/5b14609f-e023-4cd9-8858-1dcebb57dc1a | Relay Technologies | Talent Lead, Operations & Business
 
 - [ ] https://jobs.ashbyhq.com/harvey/5c9f4afc-2758-4852-88dd-698485c23618 | Harvey | Manager, GTM Platform Engineering
+
+- [ ] https://jobs.ashbyhq.com/harvey/0f979347-a9f9-4aa3-8689-b2a14a7675bf | Harvey | GTM Strategy and Operations, APAC
