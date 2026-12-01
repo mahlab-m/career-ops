@@ -1955,3 +1955,14 @@
 - [ ] https://jobs.ashbyhq.com/harvey/5c9f4afc-2758-4852-88dd-698485c23618 | Harvey | Manager, GTM Platform Engineering
 
 - [ ] https://jobs.ashbyhq.com/harvey/0f979347-a9f9-4aa3-8689-b2a14a7675bf | Harvey | GTM Strategy and Operations, APAC
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5481221008 | Anthropic | GTM Strategy and Operations, EMEA
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8213285 | Monzo | Senior Director, Commercial Operations
+- [ ] https://sumup.com/careers/positions/8938528002?gh_jid=8938528002 | SumUp | Senior Operations Manager
+- [ ] https://jobs.ashbyhq.com/alan/bca21fb1-c58d-4bbd-89fa-b8371aee2b23 | Alan | Sales Planning & Strategy
+- [ ] https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d | n8n | GTM Engineer
+- [ ] https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055101101 | Bitpanda | Senior Business Development Specialist
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8430141 | Wolt | Consumer Growth, Strategy Manager CEE - Czechia
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8428939 | Wolt | Operations Associate, Courier HR
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8430232 | Wolt | Senior Specialist, Market Planning - Finland
+- [ ] https://jobs.lever.co/sonarsource/8ff786b2-e99a-4fd0-b096-6095a7428904 | SonarSource | Director, GTM Strategy and Planning, Global
