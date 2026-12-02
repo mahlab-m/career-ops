@@ -1966,3 +1966,13 @@
 - [ ] https://job-boards.greenhouse.io/wolt/jobs/8428939 | Wolt | Operations Associate, Courier HR
 - [ ] https://job-boards.greenhouse.io/wolt/jobs/8430232 | Wolt | Senior Specialist, Market Planning - Finland
 - [ ] https://jobs.lever.co/sonarsource/8ff786b2-e99a-4fd0-b096-6095a7428904 | SonarSource | Director, GTM Strategy and Planning, Global
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5496887008 | Anthropic | Google Cloud GTM Partnerships Lead
+- [ ] https://jobs.ashbyhq.com/faculty/302d552c-483c-468b-8643-473d8f3c3cb0 | Faculty AI | Growth & Strategy Director, Life Sciences
+- [ ] https://jobs.ashbyhq.com/faculty/b26360f6-1d19-4334-9e3d-e7e600901f20 | Faculty AI | Growth & Strategy Director
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8437963 | Monzo | Senior Customer Operations Manager
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8438006 | Monzo | Strategy & Operations Manager
+- [ ] https://jobs.ashbyhq.com/airwallex/e152b49c-39ad-4d00-8d54-98d1c3bd78fe | Airwallex | GTM Partnerships Manager, DACH
+- [ ] https://jobs.ashbyhq.com/airwallex/6f9ab4ab-925d-45be-87eb-705d48db232e | Airwallex | Senior GTM Partnerships Manager, SME & Growth, ES
+- [ ] https://jobs.ashbyhq.com/mollie/6e7917c4-8194-48a9-8bfd-a8d5354938be | Mollie | Working Student - Operations Specialist (In-Person Payments)
+- [ ] https://jobs.ashbyhq.com/alan/4eac6ec3-c87a-4ba2-afec-eb72ee7a3f85 | Alan | Sales Planning & Strategy
