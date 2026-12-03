@@ -1976,3 +1976,9 @@
 - [ ] https://jobs.ashbyhq.com/airwallex/6f9ab4ab-925d-45be-87eb-705d48db232e | Airwallex | Senior GTM Partnerships Manager, SME & Growth, ES
 - [ ] https://jobs.ashbyhq.com/mollie/6e7917c4-8194-48a9-8bfd-a8d5354938be | Mollie | Working Student - Operations Specialist (In-Person Payments)
 - [ ] https://jobs.ashbyhq.com/alan/4eac6ec3-c87a-4ba2-afec-eb72ee7a3f85 | Alan | Sales Planning & Strategy
+
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8438007 | Monzo | Strategy & Operations Manager
+- [ ] https://n26.com/en-eu/careers/positions/8441739?gh_jid=8441739 | N26 | Portfolio & Product Operations Senior Analyst
+- [ ] https://traderepublic.com/en-de/about?jobId=8222393003&gh_jid=8222393003 | Trade Republic | Office Operations Manager - Paris
+- [ ] https://jobs.ashbyhq.com/forto/60dae5fb-c99c-483f-a868-37345fc07f70 | Forto | Operations Specialist - Inbound
+- [ ] https://jobs.lever.co/veepee/1ba62409-15a7-4e08-bc1c-4079b67e1a3e | Veepee | Travel Sales & Business Operations - Prácticas (H/M/X)
