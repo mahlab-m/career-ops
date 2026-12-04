@@ -1982,3 +1982,5 @@
 - [ ] https://traderepublic.com/en-de/about?jobId=8222393003&gh_jid=8222393003 | Trade Republic | Office Operations Manager - Paris
 - [ ] https://jobs.ashbyhq.com/forto/60dae5fb-c99c-483f-a868-37345fc07f70 | Forto | Operations Specialist - Inbound
 - [ ] https://jobs.lever.co/veepee/1ba62409-15a7-4e08-bc1c-4079b67e1a3e | Veepee | Travel Sales & Business Operations - Prácticas (H/M/X)
+
+- [ ] https://n26.com/en-eu/careers/positions/8437879?gh_jid=8437879 | N26 | Portfolio & Product Operations Senior Analyst
