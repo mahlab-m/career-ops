@@ -1984,3 +1984,11 @@
 - [ ] https://jobs.lever.co/veepee/1ba62409-15a7-4e08-bc1c-4079b67e1a3e | Veepee | Travel Sales & Business Operations - Prácticas (H/M/X)
 
 - [ ] https://n26.com/en-eu/careers/positions/8437879?gh_jid=8437879 | N26 | Portfolio & Product Operations Senior Analyst
+
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8446471 | Monzo | Financial Crime Operations Manager, Anti-Money Laundering
+- [ ] https://jobs.ashbyhq.com/airwallex/421eb65e-4da0-4d2f-ac80-4b1688871ae6 | Airwallex | Manager, Strategy & Operations, People & Talent
+- [ ] https://jobs.ashbyhq.com/paddle/6fdf879d-c003-4be1-822c-6a5be73250f4 | Paddle | Principal Support Operations Analyst
+- [ ] https://job-boards.greenhouse.io/behavox/jobs/8442316 | Behavox | Senior Manager, Finance Operations
+- [ ] https://job-boards.greenhouse.io/behavox/jobs/8447982 | Behavox | Senior Strategic Finance Analyst (FP&A)
+- [ ] https://job-boards.greenhouse.io/oura/jobs/4531662009 | Oura | Member Experience, Senior Operations Specialist (12-month Fixed-Term)
+- [ ] https://job-boards.eu.greenhouse.io/wallapop/jobs/4266793101 | Wallapop | GTM Systems Lead
