@@ -1992,3 +1992,9 @@
 - [ ] https://job-boards.greenhouse.io/behavox/jobs/8447982 | Behavox | Senior Strategic Finance Analyst (FP&A)
 - [ ] https://job-boards.greenhouse.io/oura/jobs/4531662009 | Oura | Member Experience, Senior Operations Specialist (12-month Fixed-Term)
 - [ ] https://job-boards.eu.greenhouse.io/wallapop/jobs/4266793101 | Wallapop | GTM Systems Lead
+
+- [ ] https://stripe.com/jobs/search?gh_jid=8397979 | Stripe | GTM Program Manager, Pricing & Product Changes
+- [ ] https://stripe.com/jobs/search?gh_jid=8404120 | Stripe | Recruiting Business Operations Analyst
+- [ ] https://jobs.ashbyhq.com/airwallex/a1e3ff56-2f05-4482-a826-987f1944c58d | Airwallex | Senior Manager, Operations Strategy (AI Chatbot/CS System)
+- [ ] https://job-boards.greenhouse.io/adyen/jobs/8395087 | Adyen | Senior GTM Finance Business Partner 
+- [ ] https://careers.hellofresh.com/global/en/job/8454575?gh_jid=8454575 | HelloFresh | Growth Strategy Manager
