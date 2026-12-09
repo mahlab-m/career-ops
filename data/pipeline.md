@@ -1998,3 +1998,13 @@
 - [ ] https://jobs.ashbyhq.com/airwallex/a1e3ff56-2f05-4482-a826-987f1944c58d | Airwallex | Senior Manager, Operations Strategy (AI Chatbot/CS System)
 - [ ] https://job-boards.greenhouse.io/adyen/jobs/8395087 | Adyen | Senior GTM Finance Business Partner 
 - [ ] https://careers.hellofresh.com/global/en/job/8454575?gh_jid=8454575 | HelloFresh | Growth Strategy Manager
+
+- [ ] https://jobs.ashbyhq.com/airwallex/9be80f34-ec89-4e60-934a-ab25fc54952b | Airwallex | Senior Manager, Operations Strategy (Customer Experience)
+- [ ] https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311 | N26 | Lead, Technology Strategy & Execution
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8228380003?gh_jid=8228380003 | Celonis | Client Account Lead - Strategy & Digital Transformation (Pharma/Life-Sciences)
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8228381003?gh_jid=8228381003 | Celonis | Client Engagement Manager - AI-Driven Transformation & Process Intelligence ( (Pharma/Life-Sciences)
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8218266003?gh_jid=8218266003 | Celonis | Client Value Partner - AI-Driven Transformation & Process Intelligence (Pharma/Life-Sciences)
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8228356003?gh_jid=8228356003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Public Sector
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8228360003?gh_jid=8228360003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
+- [ ] https://jobs.ashbyhq.com/alan/a2ea4f7f-bf80-40cd-a05b-c21e520caca5 | Alan | Sales Planning & Strategy
+- [ ] https://jobs.ashbyhq.com/alan/b61f4064-8e72-4636-828d-a267d113d513 | Alan | Marketing Operations
