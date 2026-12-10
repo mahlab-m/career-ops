@@ -2008,3 +2008,9 @@
 - [ ] https://job-boards.greenhouse.io/celonis/jobs/8228360003?gh_jid=8228360003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
 - [ ] https://jobs.ashbyhq.com/alan/a2ea4f7f-bf80-40cd-a05b-c21e520caca5 | Alan | Sales Planning & Strategy
 - [ ] https://jobs.ashbyhq.com/alan/b61f4064-8e72-4636-828d-a267d113d513 | Alan | Marketing Operations
+
+- [ ] https://jobs.ashbyhq.com/airwallex/fb6a2666-9759-4d68-b19e-b7d4d864b2e2 | Airwallex | Manager, Enterprise Strategy & GTM, CN
+- [ ] https://jobs.ashbyhq.com/checkout.com/90919fbc-c52d-43cd-8e9f-95de626662d1 | Checkout.com | Manager, Business Continuity Planning
+- [ ] https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000 | N26 | Lead, Technology Strategy & Execution
+- [ ] https://jobs.ashbyhq.com/alan/1bfd6f07-ab6b-49d2-bb72-142f7c9e1b12 | Alan | Sales Planning & Strategy
+- [ ] https://jobs.ashbyhq.com/alan/75054a5e-c4c1-4735-8e35-b72c8a849f1a | Alan | Marketing Operations
