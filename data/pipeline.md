@@ -2014,3 +2014,13 @@
 - [ ] https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000 | N26 | Lead, Technology Strategy & Execution
 - [ ] https://jobs.ashbyhq.com/alan/1bfd6f07-ab6b-49d2-bb72-142f7c9e1b12 | Alan | Sales Planning & Strategy
 - [ ] https://jobs.ashbyhq.com/alan/75054a5e-c4c1-4735-8e35-b72c8a849f1a | Alan | Marketing Operations
+
+- [ ] https://helsing.ai/jobs/5072311101?gh_jid=5072311101 | Helsing | Finance Business Partner - People & Workforce Planning
+- [ ] https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046 | N26 | Sanctions Operations Analyst
+- [ ] https://jobs.ashbyhq.com/forto/c27edd87-1bdb-46ce-8e73-9a6783f31f5f | Forto | Operations Specialist (f/m/d) - Poland
+- [ ] https://job-boards.greenhouse.io/adyen/jobs/8360175 | Adyen | Strategy and Program Manager, Global Operations
+- [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/5072847101 | Raisin | Operations Manager – Custody Operations (f/m/d)
+- [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/5075013101 | Raisin | Working Student KYC Operations (f/m/d)
+- [ ] https://careers.hellofresh.com/global/en/job/8433017?gh_jid=8433017 | HelloFresh | Paid Social Creative Strategy Lead (all genders)
+- [ ] https://careers.hellofresh.com/global/en/job/8444496?gh_jid=8444496 | HelloFresh | Workplace Operations Coordinator
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8398636 | Wolt | Operations Specialist, Supply Activation
