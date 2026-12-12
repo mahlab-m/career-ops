@@ -2024,3 +2024,10 @@
 - [ ] https://careers.hellofresh.com/global/en/job/8433017?gh_jid=8433017 | HelloFresh | Paid Social Creative Strategy Lead (all genders)
 - [ ] https://careers.hellofresh.com/global/en/job/8444496?gh_jid=8444496 | HelloFresh | Workplace Operations Coordinator
 - [ ] https://job-boards.greenhouse.io/wolt/jobs/8398636 | Wolt | Operations Specialist, Supply Activation
+
+- [ ] https://stripe.com/jobs/search?gh_jid=8475690 | Stripe | GTM Territory Operations, Senior Lead
+- [ ] https://jobs.ashbyhq.com/checkout.com/7c43b26c-6dad-479f-99aa-487e6c477ed0 | Checkout.com | Data Analyst, Operations Analytics
+- [ ] https://jobs.ashbyhq.com/checkout.com/01b5dfca-24a3-4f40-90d2-908fe5266750 | Checkout.com | Senior Data Analyst, Operations Analytics
+- [ ] https://jobs.ashbyhq.com/airwallex/4d6c3cc8-a6fd-4580-8ac0-16d02f9c5af7 | Airwallex | Associate, Account Risk Operations
+- [ ] https://job-boards.greenhouse.io/adyen/jobs/8456758 | Adyen | Associate Payment Risk Operations Analyst
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8475921 | Wolt | Strategy & Operations Manager, EMEA Merchant
