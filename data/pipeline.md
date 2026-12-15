@@ -2031,3 +2031,8 @@
 - [ ] https://jobs.ashbyhq.com/airwallex/4d6c3cc8-a6fd-4580-8ac0-16d02f9c5af7 | Airwallex | Associate, Account Risk Operations
 - [ ] https://job-boards.greenhouse.io/adyen/jobs/8456758 | Adyen | Associate Payment Risk Operations Analyst
 - [ ] https://job-boards.greenhouse.io/wolt/jobs/8475921 | Wolt | Strategy & Operations Manager, EMEA Merchant
+
+- [ ] https://stripe.com/jobs/search?gh_jid=8484847 | Stripe | Sales Strategy & Operations, Sales Strategy & Operations Analyst
+- [ ] https://job-boards.greenhouse.io/adyen/jobs/8456601 | Adyen | Head of Financial Products Operations 
+- [ ] https://jobs.ashbyhq.com/alan/4f56f324-04d1-4e1d-8690-6c529698a062 | Alan | Sales Planning & Strategy
+- [ ] https://job-boards.eu.greenhouse.io/tamara/jobs/5060315101 | Tamara | Credit Operations Associate
