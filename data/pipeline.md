@@ -2036,3 +2036,8 @@
 - [ ] https://job-boards.greenhouse.io/adyen/jobs/8456601 | Adyen | Head of Financial Products Operations 
 - [ ] https://jobs.ashbyhq.com/alan/4f56f324-04d1-4e1d-8690-6c529698a062 | Alan | Sales Planning & Strategy
 - [ ] https://job-boards.eu.greenhouse.io/tamara/jobs/5060315101 | Tamara | Credit Operations Associate
+
+- [ ] https://jobs.ashbyhq.com/alan/a9a5afce-9267-460c-84bf-aa3f9f92ed73 | Alan | Sales Planning & Strategy
+- [ ] https://jobs.ashbyhq.com/alan/1cd4e84f-801b-405b-9976-259f9f62abf6 | Alan | Finance and Strategy - Treasury Operations
+- [ ] https://jobs.ashbyhq.com/wayflyer/ea39edb3-f83a-4679-8d0a-0a64c58408d5 | Wayflyer | Credit Strategy Principal
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8437638 | Wolt | Strategy & Operations Associate Manager, Integrity - Rider Fraud
