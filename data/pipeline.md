@@ -2048,3 +2048,8 @@
 - [ ] https://jobs.ashbyhq.com/iwoca.co.uk/895c797a-d952-48f5-8541-707c9790df6f | iwoca | Senior Business Development Manager 
 - [ ] https://jobs.ashbyhq.com/iwoca.co.uk/b88bc37d-4b2c-475a-812f-e8ba8dbfd5c7 | iwoca | Business Development Manager 
 - [ ] https://careers.hellofresh.com/global/en/job/8431167?gh_jid=8431167 | HelloFresh | Senior Product Strategy Manager (all genders)
+
+- [ ] https://stripe.com/jobs/search?gh_jid=8499408 | Stripe | AI Transformation Lead, Marketing
+- [ ] https://stripe.com/jobs/search?gh_jid=8477960 | Stripe | Implementation Specialist, GTM Accelerate (French Speaking)
+- [ ] https://stripe.com/jobs/search?gh_jid=8486347 | Stripe | Program Manager, Deal Operations
+- [ ] https://stripe.com/jobs/search?gh_jid=8462863 | Stripe | Sales Strategy & Operations Business Partner (APAC)
