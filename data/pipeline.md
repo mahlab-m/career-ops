@@ -2041,3 +2041,10 @@
 - [ ] https://jobs.ashbyhq.com/alan/1cd4e84f-801b-405b-9976-259f9f62abf6 | Alan | Finance and Strategy - Treasury Operations
 - [ ] https://jobs.ashbyhq.com/wayflyer/ea39edb3-f83a-4679-8d0a-0a64c58408d5 | Wayflyer | Credit Strategy Principal
 - [ ] https://job-boards.greenhouse.io/wolt/jobs/8437638 | Wolt | Strategy & Operations Associate Manager, Integrity - Rider Fraud
+
+- [ ] https://stripe.com/jobs/search?gh_jid=8486956 | Stripe | GTM Business Operations, Manager
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8485168 | Monzo | Financial Planning and Analysis (FP&A) Analyst
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8493840 | Monzo | Senior Operations Manager, Complaints
+- [ ] https://jobs.ashbyhq.com/iwoca.co.uk/895c797a-d952-48f5-8541-707c9790df6f | iwoca | Senior Business Development Manager 
+- [ ] https://jobs.ashbyhq.com/iwoca.co.uk/b88bc37d-4b2c-475a-812f-e8ba8dbfd5c7 | iwoca | Business Development Manager 
+- [ ] https://careers.hellofresh.com/global/en/job/8431167?gh_jid=8431167 | HelloFresh | Senior Product Strategy Manager (all genders)
