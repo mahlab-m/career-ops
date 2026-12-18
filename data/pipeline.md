@@ -2053,3 +2053,11 @@
 - [ ] https://stripe.com/jobs/search?gh_jid=8477960 | Stripe | Implementation Specialist, GTM Accelerate (French Speaking)
 - [ ] https://stripe.com/jobs/search?gh_jid=8486347 | Stripe | Program Manager, Deal Operations
 - [ ] https://stripe.com/jobs/search?gh_jid=8462863 | Stripe | Sales Strategy & Operations Business Partner (APAC)
+
+- [ ] https://stripe.com/jobs/search?gh_jid=8468513 | Stripe | Business Systems Engineer, ProServ Operations
+- [ ] https://jobs.ashbyhq.com/relay/afb21a1c-a102-40a2-b79d-97a89d259f46 | Relay Technologies | Operations Manager - Pitstops
+- [ ] https://jobs.ashbyhq.com/airwallex/2cff9191-b1c3-4252-b3d4-d024efb43a4a | Airwallex | Senior Manager, AI Strategy
+- [ ] https://job-boards.greenhouse.io/mirakl/jobs/6299979004 | Mirakl | Manager, Security Operations
+- [ ] https://careers.hellofresh.com/global/en/job/8435863?gh_jid=8435863 | HelloFresh | Director of Product Development & Strategy
+- [ ] https://job-boards.greenhouse.io/wolt/jobs/8500587 | Wolt | Senior Manager, Product Strategy & Operations, DashOS
+- [ ] https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11 | Pigment | Chief of Staff to R&D
