@@ -2061,3 +2061,6 @@
 - [ ] https://careers.hellofresh.com/global/en/job/8435863?gh_jid=8435863 | HelloFresh | Director of Product Development & Strategy
 - [ ] https://job-boards.greenhouse.io/wolt/jobs/8500587 | Wolt | Senior Manager, Product Strategy & Operations, DashOS
 - [ ] https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11 | Pigment | Chief of Staff to R&D
+
+- [ ] https://job-boards.greenhouse.io/oura/jobs/4558453009 | Oura | Business Operations Lead
+- [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
