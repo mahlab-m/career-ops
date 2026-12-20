@@ -2064,3 +2064,5 @@
 
 - [ ] https://job-boards.greenhouse.io/oura/jobs/4558453009 | Oura | Business Operations Lead
 - [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
+
+- [ ] https://careers.hellofresh.com/global/en/job/8484164?gh_jid=8484164 | HelloFresh |  Director, Human Resources – Field Operations
