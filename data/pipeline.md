@@ -2066,3 +2066,11 @@
 - [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
 
 - [ ] https://careers.hellofresh.com/global/en/job/8484164?gh_jid=8484164 | HelloFresh |  Director, Human Resources – Field Operations
+
+- [ ] https://jobs.ashbyhq.com/relay/814fd049-9202-4e28-8864-60db2e5422f4 | Relay Technologies | Customer Service Operations Supervisor - Bulgaria (Remote) 
+- [ ] https://jobs.ashbyhq.com/iwoca.co.uk/493abdeb-b2c6-4905-9e21-0dd83286b0a7 | iwoca | Business Development Manager (m/f/d)
+- [ ] https://jobs.ashbyhq.com/iwoca.co.uk/4f04bc67-34d5-444f-99fd-bdbfdfe13623 | iwoca | Business Development Manager (m/w/d)
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240746003?gh_jid=8240746003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Public Sector
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
+- [ ] https://job-boards.greenhouse.io/adyen/jobs/8505924 | Adyen | Strategic Program Manager, Partnerships & GTM
+- [ ] https://jobs.ashbyhq.com/alan/48be691c-9d54-43a7-b866-b52c433518b9 | Alan | Marketing Operations
