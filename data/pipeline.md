@@ -2074,3 +2074,11 @@
 - [ ] https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
 - [ ] https://job-boards.greenhouse.io/adyen/jobs/8505924 | Adyen | Strategic Program Manager, Partnerships & GTM
 - [ ] https://jobs.ashbyhq.com/alan/48be691c-9d54-43a7-b866-b52c433518b9 | Alan | Marketing Operations
+
+- [ ] https://jobs.ashbyhq.com/checkout.com/3955a6f6-fd5e-4227-84eb-d98990be9015 | Checkout.com |  Representative, Business Development-Talent Programme
+- [ ] https://jobs.ashbyhq.com/checkout.com/2868a23e-95a0-4594-9c34-e1b9df61523f | Checkout.com | Representative, Business Development
+- [ ] https://complyadvantage.com/careers/jobs/8996590002?gh_jid=8996590002 | ComplyAdvantage | Pricing Strategy & Operations Manager
+- [ ] https://jobs.ashbyhq.com/alan/5067892e-f1c9-4bc6-b9d0-a107775578db | Alan | Marketing Operations
+- [ ] https://careers.hellofresh.com/global/en/job/8505916?gh_jid=8505916 | HelloFresh | Senior Manager, Creative Operations (all genders) 
+- [ ] https://careers.hellofresh.com/global/en/job/8493837?gh_jid=8493837 | HelloFresh | Senior Manager Reactivation Strategy ( all genders) 
+- [ ] https://job-boards.eu.greenhouse.io/tamara/jobs/5074103101 | Tamara | Collections Operations Lead
