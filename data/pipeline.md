@@ -2082,3 +2082,8 @@
 - [ ] https://careers.hellofresh.com/global/en/job/8505916?gh_jid=8505916 | HelloFresh | Senior Manager, Creative Operations (all genders) 
 - [ ] https://careers.hellofresh.com/global/en/job/8493837?gh_jid=8493837 | HelloFresh | Senior Manager Reactivation Strategy ( all genders) 
 - [ ] https://job-boards.eu.greenhouse.io/tamara/jobs/5074103101 | Tamara | Collections Operations Lead
+
+- [ ] https://jobs.ashbyhq.com/qdrant.tech/76e08a5d-222f-4ace-af9c-7ea9212b973d | Qdrant | GTM Operations Specialist
+- [ ] https://stripe.com/jobs/search?gh_jid=8501492 | Stripe | Marketing Operations, Events Program Manager
+- [ ] https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4 | Harvey | Data Operations Engineer
+- [ ] https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d | n8n | Talent Operations & Enablement Partner
