@@ -2087,3 +2087,5 @@
 - [ ] https://stripe.com/jobs/search?gh_jid=8501492 | Stripe | Marketing Operations, Events Program Manager
 - [ ] https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4 | Harvey | Data Operations Engineer
 - [ ] https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d | n8n | Talent Operations & Enablement Partner
+
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8243581003?gh_jid=8243581003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr
