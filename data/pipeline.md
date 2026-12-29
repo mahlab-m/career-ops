@@ -2089,3 +2089,11 @@
 - [ ] https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d | n8n | Talent Operations & Enablement Partner
 
 - [ ] https://job-boards.greenhouse.io/celonis/jobs/8243581003?gh_jid=8243581003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr
+
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8243582003?gh_jid=8243582003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr
+- [ ] https://jobs.ashbyhq.com/alan/1ef5eed9-8544-4e69-96c0-6b6c3aeab12e | Alan | Marketing Operations
+- [ ] https://jobs.ashbyhq.com/alan/3a981ebd-aeb4-40ef-812a-99ef45f90e17 | Alan | Sales Planning & Strategy
+- [ ] https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b | n8n | GTM Strategy & Operations Manager, Post-Sales
+- [ ] https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9 | n8n | GTM Strategy & Operations Manager, EMEA
+- [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/5089601101 | Raisin | Team Lead Product Operations - Custody (f/m/d)
+- [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/5089602101 | Raisin | Team Lead Retail Brokerage & Custody Operations (f/m/d)
