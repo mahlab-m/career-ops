@@ -2097,3 +2097,6 @@
 - [ ] https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9 | n8n | GTM Strategy & Operations Manager, EMEA
 - [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/5089601101 | Raisin | Team Lead Product Operations - Custody (f/m/d)
 - [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/5089602101 | Raisin | Team Lead Retail Brokerage & Custody Operations (f/m/d)
+
+- [ ] https://jobs.ashbyhq.com/alan/160fe1d9-376a-44a3-be26-13fd46d1ae4d | Alan | Marketing Operations
+- [ ] https://jobs.ashbyhq.com/alan/cd41c71c-b824-42ae-855c-1b7d42ed21da | Alan | Sales Planning & Strategy
