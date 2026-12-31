@@ -2100,3 +2100,7 @@
 
 - [ ] https://jobs.ashbyhq.com/alan/160fe1d9-376a-44a3-be26-13fd46d1ae4d | Alan | Marketing Operations
 - [ ] https://jobs.ashbyhq.com/alan/cd41c71c-b824-42ae-855c-1b7d42ed21da | Alan | Sales Planning & Strategy
+
+- [ ] https://jobs.ashbyhq.com/paddle/0b5a7b89-2dc2-4326-89a8-32cbbdd74ead | Paddle | Director of Risk Operations
+- [ ] https://jobs.ashbyhq.com/pleo/c41f6581-88b3-4393-abd5-6be31cee93ad | Pleo | Marketing Operations Manager
+- [ ] https://job-boards.eu.greenhouse.io/bitpanda/jobs/5042701101 | Bitpanda | Manager, AFC Strategy
